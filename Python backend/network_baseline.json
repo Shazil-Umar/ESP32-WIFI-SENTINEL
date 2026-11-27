@@ -1,0 +1,110 @@
+{
+    "C8:F6:C8:F8:A7:EF": {
+        "ssid": "Dir NUTL",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "A4:88:73:7E:88:C1": {
+        "ssid": "NUTECH-Student",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "A4:88:73:7E:88:C0": {
+        "ssid": "NUTECH-Staff",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "84:F1:47:F8:6E:00": {
+        "ssid": "NUTECH-Staff",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "84:F1:47:F8:6E:01": {
+        "ssid": "NUTECH-Student",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "A6:6B:B6:D5:5F:61": {
+        "ssid": "fiii",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "6E:61:99:0C:75:45": {
+        "ssid": "coord",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "84:F1:47:11:24:A1": {
+        "ssid": "NUTECH-Student",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "D4:76:A0:4D:D4:48": {
+        "ssid": "NUTECH-Staff2",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "50:3E:AA:5A:61:00": {
+        "ssid": "ladlay meow",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "D4:76:A0:4D:D4:49": {
+        "ssid": "NUTECH-Student2",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "3A:FC:98:12:03:CC": {
+        "ssid": "sadqa khayraat",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "00:A2:89:06:88:41": {
+        "ssid": "NUTECH-Student",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "00:A2:89:06:88:40": {
+        "ssid": "NUTECH-Staff",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "50:3E:AA:5D:1D:76": {
+        "ssid": "lab2",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "AE:56:97:72:FF:31": {
+        "ssid": "Infinix HOT 50",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2/WPA3",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "C2:13:FC:D0:0B:90": {
+        "ssid": "Pixel",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2/WPA3",
+        "first_seen": "2026-03-06 02:01:38"
+    },
+    "FE:FD:72:13:5C:53": {
+        "ssid": "Infinix HOT 30i",
+        "vendor": "Unknown Vendor",
+        "encryption": "WPA2",
+        "first_seen": "2026-03-06 02:01:39"
+    }
+}
